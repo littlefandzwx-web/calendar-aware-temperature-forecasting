@@ -1,6 +1,6 @@
 # Calendar features and hourly temperature forecasting at 107 stations
 
-Reproduction material for manuscript V6. This is a local release candidate. The supplied summaries support the published comparisons. Raw weather files, model weights and individual forecasts are not included. The code does not require a live repository or a public link.
+This public repository provides the code, summary data and reproduction instructions for manuscript V7. The [station-year manifest](references/manifest.csv) lists the original NOAA download URLs and SHA-256 checksums for all 600 station-years across 100 GHCNh stations from 2020 through 2025. Raw weather files, trained weights and individual forecasts are excluded.
 
 ## Summary-only reproduction
 
@@ -31,7 +31,7 @@ The primary short-history penalty is the difference in error between 7 and 24 ho
 
 ## Rebuilding data in a clean workspace
 
-The [NOAA annual archive](https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/) is the source for the expanded panel. Every selected URL and reference SHA-256 is in references/manifest.csv. These commands retrieve the 600 selected station-years and fail closed during preprocessing if a digest differs.
+The [NOAA annual archive](https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/access/by-year/) is the source for the expanded panel. Every selected URL and reference SHA-256 is in [references/manifest.csv](references/manifest.csv). These commands retrieve the 600 selected station-years and fail closed during preprocessing if a digest differs.
 
 ```bash
 "$PY" -B recover.py inputs/noaa --manifest references/manifest.csv --all
@@ -74,4 +74,4 @@ Historical training metadata reports torch 1.5.0, numpy 1.22.3 and pandas 0.25.3
 
 ## Source and release scope
 
-Research source files and protocol snapshots retain their original bytes for digest checks. Preserve line endings on checkout. The repository does not grant a new license or redistribute source archives. Confirm rights and choose the intended license before public distribution. The release contains no authentication material or trained checkpoints.
+Research source files and protocol snapshots retain their original bytes for digest checks. Preserve line endings on checkout. No repository-wide license has been specified.
