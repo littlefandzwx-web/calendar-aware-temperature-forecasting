@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+inputs/
+data/
+research_results/
+evaluation/cache/
+evaluation/*.csv
+*.pth
+*.pt
+*.parquet
+.env
